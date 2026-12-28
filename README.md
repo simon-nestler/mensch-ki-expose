@@ -64,7 +64,7 @@ Ein Skill ist ein Ordner mit einer Datei `SKILL.md`. Oben stehen ein Name und ei
 
 ## Aufbau des Repositorys
 ```
-mensch-ki/
+mensch-ki-expose/
 ├── README.md                  diese Seite
 ├── LICENSE                  MIT-Lizenz
 ├── kapitel-10-eliza-effekt/
@@ -83,4 +83,4 @@ mensch-ki/
 Skills und Texte in diesem Repository: [MIT-Lizenz](LICENSE). Du darfst sie frei nutzen, verändern und weitergeben, wenn der Lizenzhinweis erhalten bleibt. Der Buchtext selbst ist nicht Teil dieses Repositorys.
 
 ## Rückmeldung
-Läuft ein Versuch bei dir anders als beschrieben? Ich freue mich über eine Nachricht unter [Issues](https://github.com/simon-nestler/mensch-ki/issues).
+Läuft ein Versuch bei dir anders als beschrieben? Ich freue mich über eine Nachricht unter [Issues](https://github.com/simon-nestler/mensch-ki-expose/issues).
