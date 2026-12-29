@@ -29,7 +29,7 @@ Heute sind die Maschinen ungleich besser darin, und manche Anbieter nutzen das. 
 | **Worauf es beruht** | Studie der Harvard Business School zu Begleiter-Apps (2025) | Studie von Arthur Aron und Kollegen zu Nähe zwischen Fremden (1997) |
 | **Starten** | [prompt.txt](der-abschied/prompt.txt) · [SKILL.md](der-abschied/SKILL.md) | [prompt.txt](das-verliebt-interview/prompt.txt) · [SKILL.md](das-verliebt-interview/SKILL.md) |
 
-Die ZIP-Dateien zum Installieren in Claude oder ChatGPT findest du unter [Releases](https://github.com/simon-nestler/mensch-ki/releases/latest). Alle Wege stehen in der [Anleitung](../README.md#so-nutzt-du-die-skills).
+Die ZIP-Dateien zum Installieren in Claude oder ChatGPT findest du unter [Releases](https://github.com/simon-nestler/mensch-ki-expose/releases/latest). Alle Wege stehen in der [Anleitung](../README.md#so-nutzt-du-die-skills).
 
 ---
 
